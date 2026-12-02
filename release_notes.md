@@ -1,4 +1,6 @@
 #New
+    AA, 01-12-2026:
+        - added mineralogy - vertebrate paleo event, added sign up forms;
     AA, 23-10-2026:
         - added logo, udpated team members, added sign up form;
     AA & RN, 24-09-2026:
