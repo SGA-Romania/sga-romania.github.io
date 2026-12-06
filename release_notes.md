@@ -1,4 +1,6 @@
 #New
+    AA, 06-12-2026:
+        - site clean up + join tab;
     AA, 01-12-2026:
         - added mineralogy - vertebrate paleo event, added sign up forms;
     AA, 23-10-2026:
